@@ -1,0 +1,19 @@
+{
+  "name": "bell-tree",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "individual_hit_as5_rr1": "individual/BellTree_Hit_A#5_rr1_Mid.wav",
+    "individual_hit_c5_rr1": "individual/BellTree_Hit_C5_rr1_Mid.wav",
+    "individual_hit_d5_rr1": "individual/BellTree_Hit_D5_rr1_Mid.wav",
+    "individual_hit_e5_rr1": "individual/BellTree_Hit_E5_rr1_Mid.wav",
+    "individual_hit_fs5_rr1": "individual/BellTree_Hit_F#5_rr1_Mid.wav",
+    "individual_hit_gs5_rr1": "individual/BellTree_Hit_G#5_rr1_Mid.wav",
+    "stroke_1": "stroke/BellTree_Stroke_1_Mid.wav",
+    "stroke_10": "stroke/BellTree_Stroke_10_Mid.wav",
+    "stroke_3": "stroke/BellTree_Stroke_3_Mid.wav",
+    "stroke_4": "stroke/BellTree_Stroke_4_Mid.wav",
+    "stroke_6": "stroke/BellTree_Stroke_6_Mid.wav"
+  }
+}
